@@ -30,7 +30,8 @@ for (var _i = 0, arr_1 = arr; _i < arr_1.length; _i++) {
 }
 //for in loop:{iterates over the indices or keys}
 for (var i in arr) {
-    console.log(arr[i]);
+    // console.log(arr[i]);
+    console.log(i);
 }
 //sum of number 1 to 100
 var num1 = 1;

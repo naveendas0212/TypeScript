@@ -9,6 +9,5 @@ function verify (userDetails :(string | number)){
         return userDetails+"_stringDetails";
     }
 }
-User = "naveen"
-console.log(verify("naveen"));
-
+User = "naveen123"
+console.log(verify("naveen123"));

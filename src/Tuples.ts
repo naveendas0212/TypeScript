@@ -12,7 +12,8 @@ let user2:[string,number][] = [["Naveen",101],["sagar",102]];
 for(let i=0;i<user2.length;i++){
     for(let j=0;j<user2.length;j++){
         // console.log(j,i);
-        console.log(user2[i][j]); //0,0->naveen,
+        console.log("2d touple values are: ");
+        console.log(user2[i][j]+" "+i +" "+j); //0,0->naveen,
     }
 }
 //we can add data to the tuple by using the push method

@@ -8,6 +8,8 @@ const salary: number = 10000;
 //If we declare a variable as const it's fixed
 //salary = salary+10;  -->will get an error
 console.log(salary);
+salary+10;
+console.log(salary);
 
 // we have a "any" type it means the variable can contain data of any type
 let data: any;

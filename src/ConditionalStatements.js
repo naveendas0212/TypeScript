@@ -10,11 +10,11 @@ if (typeof StuName === "string") {
 }
 // else condition:
 var StuId = "dflk";
-if (typeof StuId === "string") {
-    console.log("you have entered a wrong type..");
+if (typeof StuId !== "string") {
+    console.log("the ID is " + StuId);
 }
 else
-    console.log("the ID is " + StuId);
+    console.log("you have entered a wrong type..");
 //if else..if else..Chain
 var Phone = phoneNum(true);
 if (typeof Phone === "string")
@@ -29,7 +29,7 @@ function phoneNum(phone) {
     return phone;
 }
 // Switch condition
-var day = 1;
+var day = 5;
 switch (day) {
     case 1:
         console.log("hey mike its day one...");

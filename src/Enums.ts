@@ -1,9 +1,10 @@
 // Enums are the data types that can hold set of constant
 //numeric
-//sting
+//string
 //hetrogenious(numeric&string)
 
-//numeric: the starting value is 0 by default, if we assign any value then the next values will be incremented by 1
+//numeric: the starting value is 0 by default,
+//if we assign any value then the next values will be incremented by 1
 enum Browser {
     Chrome,
     Edge,
@@ -35,11 +36,11 @@ function getName(name:string): number {
 }
 
 enum empDetails {
-    empName = getName("Naveen"),
+    empName = getName("naveen"),
     empId = 101,
     empAge = 21
 }
-console.log(empDetails.empName);
+console.log("Employee details "+ empDetails.empName);
 
 //String type enum
 enum environments {
@@ -51,7 +52,7 @@ enum environments {
 //hrtrogenious enum:
 enum statusCode {
     ACTIVE = "active",
-    INACTIVE = -1,
+    INACTIVE = -2,
     PENDING
 }
 console.log(statusCode.INACTIVE);

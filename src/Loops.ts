@@ -35,8 +35,10 @@ for(let i of arr){
 //for in loop:{iterates over the indices or keys}
 for(let i in arr)
 {
-    console.log(arr[i]);
+    console.log(arr[i]); // prints the values of the array
+    //console.log(i); // prints the index of the array
 }
+
 //sum of number 1 to 100
 let num1:number=1;
 let sum:number=0;

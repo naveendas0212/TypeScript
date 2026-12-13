@@ -12,7 +12,8 @@ var user2 = [["Naveen", 101], ["sagar", 102]];
 for (var i = 0; i < user2.length; i++) {
     for (var j = 0; j < user2.length; j++) {
         // console.log(j,i);
-        console.log(user2[i][j]); //0,0->naveen,
+        console.log("2d touple values are: ");
+        console.log(user2[i][j] + " " + i + " " + j); //0,0->naveen,
     }
 }
 //we can add data to the tuple by using the push method
